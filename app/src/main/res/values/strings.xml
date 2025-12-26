@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">Art Space</string>
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+
+    <!--1. the_opening_of_the_fifth_and_sixth_seals_albrecht_durer_1417_1528-->
+    <string name="the_opening_of_the_fifth_and_sixth_seals_albrecht_durer_1417_1528">The Opening of The Fifth and Sixth Seals </string>
+    <string name="maker_of_the_opening_of_the_fifth_and_sixth_seals_albrecht_durer_1417_1528">Albrecht Durer</string>
+    <string name="date_for_the_opening_of_the_fifth_and_sixth_seals_albrecht_durer_1417_1528">(1417-1528)</string>
+
+    <!--2. Vincent van Gogh — The Starry Night (1889)-->
+    <string name="van_gogh_the_starry_night_1889">The Starry Night</string>
+    <string name="maker_of_van_gogh_the_starry_night_1889">Vincent van Gogh</string>
+    <string name="date_for_van_gogh_the_starry_night_1889">(1889)</string>
+
+    <!--3. Gustav Klimt — The Kiss (1907–1908)-->
+    <string name="gustav_klimt_the_kiss__19071908_">The Kiss</string>
+    <string name="maker_of_gustav_klimt_the_kiss__19071908_">Gustav Klimt</string>
+    <string name="date_for_gustav_klimt_the_kiss__19071908_">(1907-1908)</string>
+
+    <!--4. Pablo Picasso — Guernica (1937)-->
+    <string name="pablo_picasso_guernica__1937_">Guernica</string>
+    <string name="maker_of_pablo_picasso_guernica__1937_">Pablo Picasso</string>
+    <string name="date_for_pablo_picasso_guernica__1937_">(1937)</string>
+
+    <!--5. Marc Chagall — La Mariée (1950)-->
+    <string name="marc_chagall_la_mari_e__1950_">La Mariée</string>
+    <string name="maker_of_marc_chagall_la_mari_e__1950_">Marc Chagall</string>
+    <string name="date_for_marc_chagall_la_mari_e__1950_">(1950)</string>
+
+    <!--6. Jan Lievens — Still Life with Books (1627–1628)-->
+    <string name="jan_lievens_still_life_with_books__16271628_">Still Life with Books</string>
+    <string name="maker_jan_lievens_still_life_with_books__16271628_">Jan Lievens</string>
+    <string name="date_for_jan_lievens_still_life_with_books__16271628_">(1627-1628)</string>
+
+    <!--7. Grigoriy Myasoyedov — Harvest Time (Mowers) (1887)-->
+    <string name="grigoriy_myasoyedov_harvest_time__mowers___1887_">Harvest Time (Mowers)</string>
+    <string name="maker_of_grigoriy_myasoyedov_harvest_time__mowers___1887_">Grigoriy Myasoyedov</string>
+    <string name="date_for_grigoriy_myasoyedov_harvest_time__mowers___1887_">(1887)</string>
+</resources>
